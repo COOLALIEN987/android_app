@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">MagicBump</string>
+    <string name="notification_channel_name">Nearby Touch Detection</string>
+    <string name="notification_text">Listening for touch-to-connect bumps</string>
+</resources>
